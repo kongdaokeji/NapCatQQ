@@ -9,6 +9,13 @@
 - 上游仓库：https://github.com/NapNeko/NapCatQQ （2026-11-12 移除全部 Release）
 - 本份来源：https://github.com/XingYunStar/NapCatQQ/releases/tag/v4.18.42
 
+## 国内镜像（GitCode）
+
+大陆网络访问 GitHub 较慢时，可从 GitCode 镜像取用同一份文件（内容与哈希完全一致）：
+
+- 仓库：https://gitcode.com/kongdaokeji/NapCatQQ
+- 下载：https://gitcode.com/kongdaokeji/NapCatQQ/releases/tag/v4.18.42
+
 ## 下载与校验
 
 两个文件均来自原发布，**用前请务必核对 SHA-256**：
@@ -48,6 +55,11 @@ Backup of the NapCatQQ v4.18.42 release assets.
 
 - Upstream: https://github.com/NapNeko/NapCatQQ (all releases removed by upstream on 2026-11-12)
 - Source of this copy: https://github.com/XingYunStar/NapCatQQ/releases/tag/v4.18.42
+
+## China Mirror (GitCode)
+
+If GitHub is slow from mainland China, the same files (identical SHA-256) are mirrored at
+https://gitcode.com/kongdaokeji/NapCatQQ/releases/tag/v4.18.42
 
 ## Assets
 
